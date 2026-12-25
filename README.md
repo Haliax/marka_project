@@ -1,4 +1,4 @@
 # OpenOpenProject
-Current Version: 18.0.1
+Current Version: 18.0.3
 
 Based on: https://gist.github.com/markasoftware/f5b2e55a2c2e3abb1f9eefcdf0bfff45
